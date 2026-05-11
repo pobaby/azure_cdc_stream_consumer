@@ -1,0 +1,13 @@
+{
+  "specversion": "1.0",
+  "type": "com.microsoft.SQL.CES.DML.V1",
+  "source": "/",
+  "id": "a7b82d5e-f1c8-4207-8b3a-41dcef8e6b2c",
+  "logicalid": "a7b82d5e-f1c8-4207-8b3a-41dcef8e6b2c",
+  "time": "2025-03-14T17:00:00.500Z",
+  "datacontenttype": "application/json",
+  "operation": "DEL",
+  "segmentindex": 0,
+  "finalsegment": true,
+  "data": "{\"eventsource\":{\"db\":\"db1\",\"schema\":\"dbo\",\"tbl\":\"Purchases\",\"cols\":[{\"name\":\"purchase_id\",\"type\":\"int\",\"index\":0}],\"pkkey\":[{\"columnname\":\"purchase_id\",\"value\":\"105\"}],\"transaction\":{\"commitlsn\":\"0000002E:00000340:019C\",\"beginlsn\":\"0000002E:00000340:0199\",\"sequencenumber\":3,\"committime\":\"2025-03-14T17:00:00.500Z\"}},\"eventrow\":{\"old\":\"{\\\"purchase_id\\\":105}\"\",\"current\":\"{}\"}}"
+}

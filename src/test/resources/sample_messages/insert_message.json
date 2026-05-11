@@ -1,0 +1,13 @@
+{
+  "specversion": "1.0",
+  "type": "com.microsoft.SQL.CES.DML.V1",
+  "source": "/",
+  "id": "d43f09a6-d13b-4902-86d4-17bdb5edb872",
+  "logicalid": "d43f09a6-d13b-4902-86d4-17bdb5edb872",
+  "time": "2025-03-14T16:45:20.650Z",
+  "datacontenttype": "application/json",
+  "operation": "INS",
+  "segmentindex": 0,
+  "finalsegment": true,
+  "data": "{\"eventsource\":{\"db\":\"db1\",\"schema\":\"dbo\",\"tbl\":\"Purchases\",\"cols\":[{\"name\":\"purchase_id\",\"type\":\"int\",\"index\":0},{\"name\":\"customer_name\",\"type\":\"varchar(100\",\"index\":1},{\"name\":\"product_id\",\"type\":\"int\",\"index\":2}],\"pkkey\":[{\"columnname\":\"purchase_id\",\"value\":\"105\"}],\"transaction\":{\"commitlsn\":\"0000002C:00000300:017C\",\"beginlsn\":\"0000002C:00000300:0179\",\"sequencenumber\":1,\"committime\":\"2025-03-14T16:45:20.650Z\"}},\"eventrow\":{\"old\":\"{}\",\"current\":\"{\\\"purchase_id\\\":105,\\\"customer_name\\\":\\\"Anna Doe\\\",\\\"product_id\\\":101}\"}}"
+}

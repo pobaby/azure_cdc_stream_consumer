@@ -1,0 +1,67 @@
+# CDC Stream Consumer Configuration Example
+# Copy this file and modify for your environment
+
+# Source database configuration (Azure SQL / SQL Server)
+sourceDatabase:
+  host: your-server.database.windows.net
+  port: 1433
+  database: your_database
+  username: your_user
+  password: ${DB_PASSWORD}  # Use environment variable for security
+  authType: SQL_AUTH  # Options: SQL_AUTH, MANAGED_IDENTITY
+
+# Message system configuration
+messageSystem:
+  # Type: EVENT_HUBS or KAFKA
+  type: EVENT_HUBS
+
+  # For Event Hubs:
+  namespace: your-namespace.servicebus.windows.net
+  eventHubName: cdc-events
+  consumerGroup: $Default
+
+  # For Kafka ( uncomment and configure if using Kafka ):
+  # namespace: localhost:9092
+  # topic: cdc-topic
+
+  # Authentication configuration
+  auth:
+    # For Event Hubs with Managed Identity:
+    type: MANAGED_IDENTITY
+
+    # For Event Hubs with Connection String:
+    # type: CONNECTION_STRING
+    # connectionString: ${EVENTHUB_CONNECTION_STRING}
+
+    # For Kafka with SASL_PLAIN:
+    # type: SASL_PLAIN
+    # username: kafka_user
+    # password: ${KAFKA_PASSWORD}
+
+# Tables to capture changes from
+tables:
+  - schema: dbo
+    tableName: Orders
+    # columns:  # Optional, capture all columns if not specified
+    #   - order_id
+    #   - customer_id
+    #   - order_date
+
+  - schema: dbo
+    tableName: Customers
+
+# Output configuration
+output:
+  type: FILE  # Options: FILE, QUEUE, LOG
+  outputPath: ./output
+  format: json  # Options: json, avro
+
+# Parallelism configuration (for high throughput)
+parallelism:
+  workerCount: 4
+  localQueueSize: 1000
+  sharedQueueSize: 5000
+  batchSize: 100
+  batchInterval: 1s
+  checkpointInterval: 1m
+  checkpointEventCount: 1000

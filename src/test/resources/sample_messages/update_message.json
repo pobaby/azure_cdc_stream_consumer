@@ -1,0 +1,13 @@
+{
+  "specversion": "1.0",
+  "type": "com.microsoft.SQL.CES.DML.V1",
+  "source": "/",
+  "id": "f52a18b7-c3d9-4803-95e8-38fce4f7c9a1",
+  "logicalid": "f52a18b7-c3d9-4803-95e8-38fce4f7c9a1",
+  "time": "2025-03-14T16:50:30.123Z",
+  "datacontenttype": "application/json",
+  "operation": "UPD",
+  "segmentindex": 0,
+  "finalsegment": true,
+  "data": "{\"eventsource\":{\"db\":\"db1\",\"schema\":\"dbo\",\"tbl\":\"Purchases\",\"cols\":[{\"name\":\"purchase_id\",\"type\":\"int\",\"index\":0},{\"name\":\"quantity\",\"type\":\"int\",\"index\":5}],\"pkkey\":[{\"columnname\":\"purchase_id\",\"value\":\"105\"}],\"transaction\":{\"commitlsn\":\"0000002D:00000320:018C\",\"beginlsn\":\"0000002D:00000320:0189\",\"sequencenumber\":2,\"committime\":\"2025-03-14T16:50:30.123Z\"}},\"eventrow\":{\"old\":\"{\\\"purchase_id\\\":105,\\\"quantity\\\":1}\"\",\"current\":\"{\\\"purchase_id\\\":105,\\\"quantity\\\":5}\"}}"
+}
